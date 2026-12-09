@@ -4,4 +4,3 @@
 
 ## Dal Notları
 - Bu satır feat/readme-notlari dalında eklendi.
-- Geçici taslak not
